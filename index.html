@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text-to-Speech AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Text-to-Speech AI</h1>
+        <textarea id="text-input" placeholder="Enter text here..."></textarea>
+        <div class="controls">
+            <select id="voice-select"></select>
+            <button id="speak-button">Speak</button>
+            <div class="toggle-group">
+                <label class="switch">
+                    <input type="checkbox" id="word-by-word-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label">Word by Word</span>
+            </div>
+            <div class="toggle-group">
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label">Dark Mode</span>
+            </div>
+            <div class="toggle-group">
+                <label class="switch">
+                    <input type="checkbox" id="cut-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label">Cut Speech</span>
+            </div>
+            <div class="toggle-group">
+                <label class="switch">
+                    <input type="checkbox" id="speak-on-type-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label">Speak on Type (Word by Word)</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
